@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Reservación</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Reserva de habitación</h1>
+        </header>
+        <main>
+            <form>
+                <fieldset>
+                    <table>
+                        <legend> Informacion personal</legend>
+
+                        <tr>
+                            <td>
+                                <label for="inputNombres">Nombres:</label>
+                                <input type="text" name="inputNombres" id="inputNombres" placeholder="Ej. Juan Carlos">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="inputApellidos">Apellidos:</label>
+                                <input type="text" name="inputApellidos" id="inputApellidos" placeholder="Ej. González Salgado">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="inpTelefono">Telefono de contacto:</label>
+                                <input type="number" name="inpTelefono" id="inpTelefono" placeholder="Ej. 7771112222">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="inpRFC">RFC:</label>
+                                <input type="text" name="inpRFC" id="inpRFC" placeholder="Ej. EJM951103H34">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <label for="selIdioma">Idioma:</label>
+                                <select name="selIdioma" id="selIdioma">
+                                    <option value="-1">seleccione...</option>
+                                    <option value="es">Español</option>
+                                    <option value="en">Ingles</option>
+                                    <option value="fr">Frances</option>
+                                    <option value="por">Portuges</option>
+                                    <option value="ch">Chino</option>
+                                    <option value="ru">Ruso</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Informacion de domicilio</legend>
+
+                    <table>
+                        <tr>
+                            <td>
+                                    <label for="inpDireccion">Direccion:</label>
+                                    <input type="text" name="inpDomicilio" id="inpDireccion" placeholder="Ej. Av. Reforma">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                    <label for="inpCalle">Calle:</label>
+                                    <input type="text" name="inpDomicilio" id="inpCalle" placeholder="Ej. Calle Benito Juárez">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                    <label for="inpColonia">Colonia:</label>
+                                    <input type="text" name="inpDomicilio" id="inpColonia" placeholder="Ej. Colonia Del Valle">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                    <label for="inpNumero">Numero de domuciolio:</label>
+                                    <input type="number" name="inpDomicilio" id="inpNumero" placeholder="Ej. 456">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                    <label for="inpCP">Codigo Postal:</label>
+                                    <input type="number" name="inpDomicilio" id="inpCP" placeholder="Ej. 62000">
+                            </td>
+                        </tr>
+                    </table>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Informacion de la Reserva</legend>
+
+                    <table>
+                        <tr>
+                            <td colspan="3">
+                                <label for="inpEntrada">Fecha de Entrada:</label>
+                                <input type="date" name="inpEntrada" id="inpEntrada">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                <label for="inpSalida">Fecha de salida:</label>
+                                <input type="date" name="inpSalida" id="inpSalida">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                <label for="inpHuespedes">Numero de huespedes:</label>
+                                <input type="number" name="inpHuespedes" id="inpHuespedes" placeholder="Ej. 8">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                Tipo de habitación:
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="1">
+                                <input type="radio" name="inpHabitacion" id="inpSimple">
+                                <label for="inpSimple">Simple</label>
+                            </td>
+                            <td colspan="1">
+                                <input type="radio" name="inpHabitacion" id="inpDuplex">
+                                <label for="inpDuplex">Duplex</label>
+                            </td>
+                            <td colspan="1">
+                                <input type="radio" name="inpHabitacion" id="inpPremium">
+                                <label for="inpPremium">Premium</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3">
+                                Tipo de cama:
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="1">
+                                <input type="radio" name="inpCama" id="inpMatrimonial">
+                                <label for="inpMatrimonial">Matrimonial</label>
+                            </td>
+                            <td colspan="1">
+                                <input type="radio" name="inpCama" id="inpKing">
+                                <label for="inpKing">King</label>
+                            </td>
+                            <td colspan="1">
+                                <input type="radio" name="inpCama" id="inpQueen">
+                                <label for="inpQueen">Queen</label>
+                            </td>
+                        </tr>
+                    </table>
+                </fieldset>
+
+                <button type="reset" id="reinicio">Borrar todo</button>
+                <button type="submit" id="reserva">Reservar ahora</button>
+            </form>
+        </main>
+        <footer>
+
+        </footer>
+
+    </body>
+</html>
